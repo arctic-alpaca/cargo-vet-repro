@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["bar"]
+
+[workspace.dependencies]
+rand_core = "0.9.3"
